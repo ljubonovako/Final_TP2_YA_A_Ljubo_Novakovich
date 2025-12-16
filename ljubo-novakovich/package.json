@@ -1,0 +1,26 @@
+{
+  "name": "sistema-sensores-iot",
+  "version": "1.0.0",
+  "description": "Backend",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "express",
+    "iot",
+    "sensors",
+    "tp2"
+  ],
+  "author": "Ljubo Novakovich",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
